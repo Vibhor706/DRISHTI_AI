@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><title>Drishti • Independent review</title
+  ><meta name="viewport" content="width=device-width,initial-scale=1" /><link
+    rel="stylesheet"
+    href="/assets/style.css"
+  /><link rel="icon" href="data:," />
+  <main>
+    <h1>Independent review</h1>
+    <p>
+      One encounter per recording. Label before seeing predictions. Use a
+      verified rider viewpoint for first visibility or leave it blank.
+    </p>
+    <div class="grid">
+      <video
+        controls
+        muted
+        id="video"
+        style="max-height: 65vh; width: 100%"
+      ></video>
+      <form class="card stack">
+        <label>Day recorded <input type="date" id="day" required /></label
+        ><label
+          >Condition
+          <select id="condition">
+            <option>daylight</option>
+            <option>rain</option>
+            <option>darkness</option>
+          </select></label
+        ><label
+          >Split
+          <select id="split">
+            <option>tuning</option>
+            <option>test</option>
+          </select></label
+        ><label
+          >Conflict
+          <select required id="truth">
+            <option value="">Choose</option>
+            <option>visible</option>
+            <option>hidden</option>
+            <option>none</option>
+          </select></label
+        ><label
+          >First direct visibility (s)
+          <input type="number" min="0" step="any" id="visible" /></label
+        ><button type="button" id="mark">Use current time</button
+        ><button class="primary">Save review</button>
+        <p id="status" role="status"></p>
+      </form>
+    </div>
+  </main>
+  <script type="module" src="/assets/label.js"></script>
+  <script type="module" src="/assets/select.js"></script>
+</html>

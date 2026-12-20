@@ -1,0 +1,80 @@
+# Dependency inventory
+
+Linux test environment. Packages are installed separately. Review each package’s full licence, bundled code and media codec terms before redistribution.
+
+- [altair 6.4.0](https://pypi.org/project/altair/6.4.0/) — BSD-3-Clause
+- [annotated-doc 0.0.7](https://pypi.org/project/annotated-doc/0.0.7/) — MIT
+- [annotated-types 0.8.0](https://pypi.org/project/annotated-types/0.8.0/) — MIT
+- [anyio 4.16.0](https://pypi.org/project/anyio/4.16.0/) — MIT
+- [attrs 26.1.0](https://pypi.org/project/attrs/26.1.0/) — MIT
+- [av 19.1.0](https://pypi.org/project/av/19.1.0/) — BSD-3-Clause
+- [certifi 2026.11.20](https://pypi.org/project/certifi/2026.11.20/) — MPL-2.0
+- [charset-normalizer 3.5.3](https://pypi.org/project/charset-normalizer/3.5.3/) — MIT
+- [click 8.5.1](https://pypi.org/project/click/8.5.1/) — BSD-3-Clause
+- [contourpy 1.4.0](https://pypi.org/project/contourpy/1.4.0/) — BSD-3-Clause
+- [cycler 0.12.1](https://pypi.org/project/cycler/0.12.1/) — Copyright (c) 2015, matplotlib project
+- [defusedxml 0.7.1](https://pypi.org/project/defusedxml/0.7.1/) — PSFL
+- [docstring_parser 0.18.0](https://pypi.org/project/docstring_parser/0.18.0/) — MIT
+- [fastapi 0.168.3](https://pypi.org/project/fastapi/0.168.3/) — MIT
+- [flatbuffers 26.12.11](https://pypi.org/project/flatbuffers/26.12.11/) — Apache 2.0
+- [fonttools 4.69.1](https://pypi.org/project/fonttools/4.69.1/) — MIT
+- [h11 0.16.0](https://pypi.org/project/h11/0.16.0/) — MIT
+- [httpcore 1.0.9](https://pypi.org/project/httpcore/1.0.9/) — BSD-3-Clause
+- [httpx 0.29.0](https://pypi.org/project/httpx/0.29.0/) — BSD-3-Clause
+- [hypothesis 6.177.1](https://pypi.org/project/hypothesis/6.177.1/) — MPL-2.0
+- [idna 3.22](https://pypi.org/project/idna/3.22/) — BSD-3-Clause
+- [imageio-ffmpeg 0.8.2](https://pypi.org/project/imageio-ffmpeg/0.8.2/) — BSD-2-Clause
+- [iniconfig 2.3.1](https://pypi.org/project/iniconfig/2.3.1/) — MIT
+- [itsdangerous 2.2.0](https://pypi.org/project/itsdangerous/2.2.0/) — See distribution licence files
+- [Jinja2 3.1.6](https://pypi.org/project/Jinja2/3.1.6/) — See distribution licence files
+- [jsonargparse 4.54.0](https://pypi.org/project/jsonargparse/4.54.0/) — MIT
+- [jsonschema 4.26.0](https://pypi.org/project/jsonschema/4.26.0/) — MIT
+- [jsonschema-specifications 2025.9.1](https://pypi.org/project/jsonschema-specifications/2025.9.1/) — MIT
+- [kiwisolver 1.5.1](https://pypi.org/project/kiwisolver/1.5.1/) — =========================
+- [markdown-it-py 4.4.0](https://pypi.org/project/markdown-it-py/4.4.0/) — See distribution licence files
+- [MarkupSafe 3.0.4](https://pypi.org/project/MarkupSafe/3.0.4/) — BSD-3-Clause
+- [matplotlib 3.10.8](https://pypi.org/project/matplotlib/3.10.8/) — License agreement for matplotlib versions 1.3.0 and later
+- [mdurl 0.1.2](https://pypi.org/project/mdurl/0.1.2/) — See distribution licence files
+- [narwhals 2.31.0](https://pypi.org/project/narwhals/2.31.0/) — MIT
+- [numpy 2.3.5](https://pypi.org/project/numpy/2.3.5/) — Copyright (c) 2005-2025, NumPy Developers.
+- [onnxruntime 1.32.0](https://pypi.org/project/onnxruntime/1.32.0/) — MIT License
+- [opencv-python 5.1.0.95](https://pypi.org/project/opencv-python/5.1.0.95/) — Apache 2.0
+- [opentelemetry-api 1.46.2](https://pypi.org/project/opentelemetry-api/1.46.2/) — Apache-2.0
+- [packaging 26.4](https://pypi.org/project/packaging/26.4/) — Apache-2.0 OR BSD-2-Clause
+- [pandas 3.1.2](https://pypi.org/project/pandas/3.1.2/) — BSD-3-Clause
+- [pillow 13.0.0](https://pypi.org/project/pillow/13.0.0/) — MIT-CMU
+- [pluggy 1.7.0](https://pypi.org/project/pluggy/1.7.0/) — MIT
+- [protobuf 7.37.1](https://pypi.org/project/protobuf/7.37.1/) — BSD-3-Clause
+- [pyarrow 26.0.1](https://pypi.org/project/pyarrow/26.0.1/) — Apache-2.0
+- [pydantic 2.14.4](https://pypi.org/project/pydantic/2.14.4/) — MIT
+- [pydantic_core 2.50.5](https://pypi.org/project/pydantic_core/2.50.5/) — MIT
+- [pydeck 0.9.4](https://pypi.org/project/pydeck/0.9.4/) — Apache License 2.0
+- [pyDeprecate 0.16.0](https://pypi.org/project/pyDeprecate/0.16.0/) — Apache-2.0
+- [Pygments 2.21.0](https://pypi.org/project/Pygments/2.21.0/) — BSD-2-Clause
+- [pyparsing 3.3.4](https://pypi.org/project/pyparsing/3.3.4/) — MIT
+- [pytest 9.2.0](https://pypi.org/project/pytest/9.2.0/) — MIT
+- [python-dateutil 4.0.0](https://pypi.org/project/python-dateutil/4.0.0/) — BSD-3-Clause
+- [python-multipart 0.0.37](https://pypi.org/project/python-multipart/0.0.37/) — Apache-2.0
+- [PyYAML 6.0.3](https://pypi.org/project/PyYAML/6.0.3/) — MIT
+- [referencing 0.37.0](https://pypi.org/project/referencing/0.37.0/) — MIT
+- [requests 2.34.2](https://pypi.org/project/requests/2.34.2/) — Apache-2.0
+- [rich 15.0.0](https://pypi.org/project/rich/15.0.0/) — MIT
+- [rpds-py 2026.9.1](https://pypi.org/project/rpds-py/2026.9.1/) — MIT
+- [ruff 0.17.8](https://pypi.org/project/ruff/0.17.8/) — MIT
+- [scipy 1.18.1](https://pypi.org/project/scipy/1.18.1/) — Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.
+- [shapely 2.2.0](https://pypi.org/project/shapely/2.2.0/) — BSD-3-Clause
+- [sortedcontainers 2.4.0](https://pypi.org/project/sortedcontainers/2.4.0/) — Apache 2.0
+- [starlette 1.11.2](https://pypi.org/project/starlette/1.11.2/) — BSD-3-Clause
+- [streamlit 1.68.0](https://pypi.org/project/streamlit/1.68.0/) — Apache-2.0
+- [supervision 0.34.1](https://pypi.org/project/supervision/0.34.1/) — MIT
+- [tqdm 4.70.2](https://pypi.org/project/tqdm/4.70.2/) — MPL-2.0 AND MIT
+- [trackers 2.7.1](https://pypi.org/project/trackers/2.7.1/) — Apache License 2.0
+- [typing-inspection 0.4.5](https://pypi.org/project/typing-inspection/0.4.5/) — MIT
+- [typing_extensions 4.16.0](https://pypi.org/project/typing_extensions/4.16.0/) — PSF-2.0
+- [tzdata 2026.6](https://pypi.org/project/tzdata/2026.6/) — Apache-2.0
+- [urllib3 2.8.1](https://pypi.org/project/urllib3/2.8.1/) — MIT
+- [uvicorn 0.58.0](https://pypi.org/project/uvicorn/0.58.0/) — BSD-3-Clause
+- [watchdog 7.1.1](https://pypi.org/project/watchdog/7.1.1/) — Apache-2.0
+- [websockets 17.4](https://pypi.org/project/websockets/17.4/) — BSD-3-Clause
+
+FFmpeg and libx264 are supplied by the installed imageio-ffmpeg wheel. Check its platform-specific GPL and codec terms before redistributing binaries. The ZIP distributes source and synthetic media only. Front-end SVGs are original. Browser QA uses external development tools Playwright (Apache-2.0) and axe-core (MPL-2.0).

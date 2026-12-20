@@ -1,0 +1,16 @@
+numpy==2.3.5
+shapely==2.2.0
+PyYAML==6.0.3
+opencv-python==5.1.0.95
+supervision==0.34.1
+trackers==2.7.1
+av==19.1.0
+onnxruntime==1.32.0
+matplotlib==3.10.8
+streamlit==1.68.0
+pytest==9.2.0
+fastapi==0.168.3
+uvicorn==0.58.0
+httpx==0.29.0
+hypothesis==6.177.1
+imageio-ffmpeg==0.8.2

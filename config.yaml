@@ -1,0 +1,71 @@
+# ALL VALUES BELOW: PLACEHOLDER - must be set by a road-safety engineer
+seed: 2027
+margin: 0.35
+k: 1
+sigma: 0.12
+speed_floor: 0.4
+max_speed: 45
+max_gap: 0.6
+min_confidence: 0.35
+detector_floor: 0.15
+nms: 0.45
+role_overlap: 0.15
+role_frames: 2
+calibration_limit_m: 0.35
+min_texture: 12
+max_shift_px: 9
+min_matches: 8
+match_distance: 48
+max_coverage_loss: 0.25
+bus_overlap: 0.2
+track_buffer: 30
+matching: 0.8
+threads: 3
+minimum_cases: 5
+bootstrap: 500
+confidence_level: 0.95
+target_fps: 10
+leak_check: 0.98
+demo:
+  speed: 15
+  distance: 60
+  rider_x: 3
+  bus_length: 12
+  edge: 1.5
+  left: -1
+  stops: [2,12]
+  sweep: [1,20]
+  fps: 20
+  speeds: [9,12,15,18]
+  noise: 0.18
+  dropout: 0.08
+  exposure: 10
+  cases: 120
+  lanes: [2.4,3.6]
+  start_y: 30
+  crossing_depth: 1
+  walk: 1.5
+  walk_range: [0.6,2.0]
+  ped_range: [-2,3]
+  offsets: [2,4,8,12,18]
+  condition_noise: {daylight: 1, rain: 2, darkness: 3}
+  crossing_start: -2
+  crossing_end: 6
+  demo_start: -0.2
+  hold_s: 1
+min_iou: 0.1
+track_hits: 1
+fallback_fps: 25
+velocity_window: 0.45
+max_walk_speed: 5
+min_walk_speed: 0.1
+calibration_condition: 100000000
+holdout_error_m: 0.5
+ui:
+  limit_mb: 4096
+  preview_width: 1280
+  retention_days: 1
+  block: 256
+  presets: {Fast: 640, Balanced: 960, Full: 1280}
+  max_setback: 30
+  camera_seconds: 10

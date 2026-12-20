@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><link rel="icon" href="data:," /><title>
+    Drishti • Design reference</title
+  ><link rel="stylesheet" href="/assets/style.css" />
+  <main class="stack">
+    <h1>Drishti / Design reference</h1>
+    <nav>
+      <button aria-current="step"><i>1</i>Upload</button
+      ><button>Calibrate</button><button disabled>Analyse</button
+      ><button>Review</button><button>What-if</button><button>Evidence</button>
+    </nav>
+    <section class="card stack">
+      <h2>System colours and decisions</h2>
+      <div class="row">
+        <b class="tag">SYNTHETIC</b><span class="state WARN">△ WARN</span
+        ><span class="state UNCERTAIN">? UNCERTAIN</span
+        ><span class="state">− No alert (not a safety claim)</span>
+      </div>
+      <div class="row">
+        <button class="primary">Choose video</button><button>Secondary</button
+        ><button disabled>Unavailable</button
+        ><button
+          class="flat"
+          onclick="document.documentElement.classList.toggle('light')"
+        >
+          Change theme</button
+        ><button
+          title="Review limitations"
+          onclick="document.querySelector('dialog').showModal()"
+        >
+          Modal and tooltip
+        </button>
+      </div>
+    </section>
+    <div class="two">
+      <article class="card stack">
+        <h2>Analysis controls</h2>
+        <div class="row">
+          <button aria-pressed="true" class="primary">Recorded video</button
+          ><button aria-pressed="false">Plan view</button>
+        </div>
+        <label>Setback<input type="range" /></label
+        ><label><input type="checkbox" checked /> Paths</label>
+      </article>
+      <article class="card stack">
+        <h2>Feedback</h2>
+        <p>No recordings yet.</p>
+        <progress aria-label="Loading"></progress
+        ><span role="status">Preparing preview…</span>
+        <p class="error">Unable to read video. Choose another file.</p>
+      </article>
+    </div>
+    <dialog>
+      Local processing only.
+      <button onclick="this.parentNode.close()">Close</button>
+    </dialog>
+  </main>
+</html>

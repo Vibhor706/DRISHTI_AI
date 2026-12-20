@@ -1,0 +1,16 @@
+__pycache__/
+.pytest_cache/
+.venv/
+out/
+*.onnx
+site.json
+*.webm
+*.mp4
+*.avi
+*.jsonl
+reviews.csv
+manifest.csv
+
+.local/
+.hypothesis/
+*.log
